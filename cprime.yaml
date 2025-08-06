@@ -1,0 +1,17 @@
+config_schema:
+  type: object
+  required: []
+  properties: {}
+server_name: memory
+command: npx
+args:
+  - y
+  - "@modelcontextprotocol/server-memory"
+env:
+  - "MEMORY_FILE_PATH": "./memory.json"
+# Optional metadata
+description: A Model Context Protocol server that A basic implementation of persistent memory using a local knowledge graph..
+owner: Standard MCP
+license: Apache-2.0
+package: memory
+vendor: Anthropic
